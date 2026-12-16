@@ -1,16 +1,17 @@
-# React + Vite
+# Full Stack Open – Part 1a: Introduction to React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Exercise 1.1 – Course Information, Step 1
 
-Currently, two official plugins are available:
+- Created Header, Content, and Total components.
+- Passed course information through props.
+- Calculated the total number of exercises.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Exercise 1.2 – Course Information, Step 2
 
-## React Compiler
+- Created a reusable Part component.
+- Refactored Content to render three Part components.
+- Passed each part's name and exercise count through props.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Completion Status
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Exercises 1.1 and 1.2 completed.
